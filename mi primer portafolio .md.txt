@@ -1,0 +1,60 @@
+# 🎬 Nana — Contenido con chips de IA
+
+**Creadora de contenido | Shorts, edits y virales | Descubriendo la IA**
+
+---
+
+## 📱 Qué hago
+
+Me gusta crear contenido para **TikTok** y **YouTube Shorts**: edits, challenges, datos curiosos y lo que pinte. Pero siempre con un toque diferente: estoy aprendiendo a integrarle **inteligencia artificial** a mis videos para hacer cosas que van un paso más allá.
+
+Estoy en el **Taller de IA** para entender cómo funcionan estas herramientas por dentro y sacarles el máximo jugo. No quiero ser solo la que usa filtros: quiero ser la que aprende a crearlos.
+
+---
+
+## 🎨 Skills
+
+- **Edición de vídeo:** CapCut, DaVinci Resolve
+- **IA para contenido:** ChatGPT (guiones e ideas virales), Midjourney / Leonardo.ai (generación de imagen)
+- **Prompt Engineering:** Optimización de instrucciones para obtener respuestas precisas de modelos LLM
+- **Portfolio & Code:** Markdown, GitHub, VS Code
+- **Diseño & Miniaturas:** Canva + IA generativa
+
+---
+
+## 🚀 Proyectos
+
+### 🎮 Recomendadores de Juegos & IA
+Serie de videos cortos donde pongo a prueba recomendaciones de videojuegos generadas por IA y las comparo con análisis reales de la comunidad.  
+**Tools:** ChatGPT, CapCut, Canva
+
+### 👾 Gaming & Edición Creativa
+Contenido enfocado en gameplays, intros animadas y efectos visuales generados con herramientas de IA.  
+**Tools:** DaVinci Resolve, Runway, Midjourney
+
+### 📁 Portfolio GitHub
+Este mismo repositorio. Diseñado como mi carta de presentación para mostrar mis proyectos, experimentos y flujo de trabajo con IA.  
+**Tools:** Markdown, ChatGPT, VS Code
+
+---
+
+## 🧪 Experimentos con IA
+
+| Experimento | Qué hice | Resultado |
+| :--- | :--- | :--- |
+| **Guiones automáticos** | Creación de estructura de ganchos (*hooks*) y cierres con ChatGPT | Retención mejorada en los primeros 3 segundos |
+| **Subtítulos dinámicos** | Generación y estilizado de subtítulos animados con IA | Aumento en la tasa de visualización completa |
+| **Optimización SEO** | Análisis de tendencias y sugerencia de hashtags/títulos virales | Mayor alcance orgánico en Shorts y TikTok |
+
+---
+
+## 📲 Mis redes
+
+- **TikTok:** [@tu-usuario](https://tiktok.com/@tu-usuario)
+- **YouTube:** [@tu-canal](https://youtube.com/@tu-canal)
+- **GitHub:** [github.com/tu-usuario](https://github.com/tu-usuario)
+- **Instagram:** [@tu-usuario](https://instagram.com/tu-usuario)
+
+---
+
+> *"La IA no reemplaza tu creatividad: la potencia. El toque humano lo ponés vos."*
